@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "error-budget-masking-eval"
+version = "0.1.0"
+description = "Multi-tier precision evaluation and offline K-budget rescoring harness for quantized agents on tau2-bench retail workflows."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "matplotlib>=3.8",
+    "numpy>=1.26",
+]
+
+[project.optional-dependencies]
+runner = [
+    "litellm>=1.50",
+]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+ebm-eval = "ebm_eval.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
