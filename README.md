@@ -59,8 +59,8 @@ This repository implements the complete evaluation and analysis harness for **Er
 ### 1. Download this repository
 
 ```bash
-git clone <YOUR_GITHUB_REPO_URL>
-cd <YOUR_REPO_DIRECTORY>
+git clone https://github.com/KaganTarikBaran/CS256Project.git
+cd CS256Project
 ```
 
 ### 2. Create a virtual environment and install `ebm-eval`
