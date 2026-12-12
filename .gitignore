@@ -8,6 +8,6 @@ build/
 dist/
 runs/
 outputs/
-figures/
+/figures/
 .env
 .DS_Store

@@ -1,0 +1,21 @@
+device_key,device_name,total_ram_gb,usable_app_ram_gb,tier,quant_tag,memory_gb,fits_device,headroom_gb
+mobile_6gb,6 GB Mobile Smartphone,6.0,3.5,FP16,fp16,6.8,False,-3.3
+mobile_6gb,6 GB Mobile Smartphone,6.0,3.5,INT8,q8_0,3.6,False,-0.1
+mobile_6gb,6 GB Mobile Smartphone,6.0,3.5,INT4,q4_K_M,2.2,True,1.3
+mobile_6gb,6 GB Mobile Smartphone,6.0,3.5,INT3,q3_K_S,1.7,True,1.8
+mobile_6gb,6 GB Mobile Smartphone,6.0,3.5,INT2,q2_K,1.3,True,2.2
+mobile_8gb,8 GB Mobile Smartphone,8.0,5.0,FP16,fp16,6.8,False,-1.8
+mobile_8gb,8 GB Mobile Smartphone,8.0,5.0,INT8,q8_0,3.6,True,1.4
+mobile_8gb,8 GB Mobile Smartphone,8.0,5.0,INT4,q4_K_M,2.2,True,2.8
+mobile_8gb,8 GB Mobile Smartphone,8.0,5.0,INT3,q3_K_S,1.7,True,3.3
+mobile_8gb,8 GB Mobile Smartphone,8.0,5.0,INT2,q2_K,1.3,True,3.7
+laptop_16gb,16 GB Consumer Laptop,16.0,10.0,FP16,fp16,6.8,True,3.2
+laptop_16gb,16 GB Consumer Laptop,16.0,10.0,INT8,q8_0,3.6,True,6.4
+laptop_16gb,16 GB Consumer Laptop,16.0,10.0,INT4,q4_K_M,2.2,True,7.8
+laptop_16gb,16 GB Consumer Laptop,16.0,10.0,INT3,q3_K_S,1.7,True,8.3
+laptop_16gb,16 GB Consumer Laptop,16.0,10.0,INT2,q2_K,1.3,True,8.7
+workstation_48gb,Apple M3 Max (48 GB),48.0,36.0,FP16,fp16,6.8,True,29.2
+workstation_48gb,Apple M3 Max (48 GB),48.0,36.0,INT8,q8_0,3.6,True,32.4
+workstation_48gb,Apple M3 Max (48 GB),48.0,36.0,INT4,q4_K_M,2.2,True,33.8
+workstation_48gb,Apple M3 Max (48 GB),48.0,36.0,INT3,q3_K_S,1.7,True,34.3
+workstation_48gb,Apple M3 Max (48 GB),48.0,36.0,INT2,q2_K,1.3,True,34.7

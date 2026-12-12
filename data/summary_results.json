@@ -1,0 +1,768 @@
+{
+  "models": {
+    "qwen2.5-3b": [
+      {
+        "model_family": "qwen2.5-3b",
+        "display_name": "Qwen2.5-3B",
+        "tier": "FP16",
+        "quant_tag": "fp16",
+        "bits": 16,
+        "memory_gb": 6.8,
+        "num_episodes": 15,
+        "num_unique_tasks": 15,
+        "num_trials": 1,
+        "standard_k": 10,
+        "strict_k": 2,
+        "standard_pass_rate_pct": 66.7,
+        "strict_pass_rate_pct": 60.0,
+        "masking_gap_pct": -6.7,
+        "total_tool_errors": 11,
+        "channel_counts": {
+          "tool_name_hallucination": 1,
+          "argument_schema_error": 3,
+          "entity_id_mismatch": 7
+        },
+        "amplification_vs_fp16": {
+          "total": 1.0,
+          "entity_id_mismatch": 1.0
+        },
+        "k_curve_pct": {
+          "0": 40.0,
+          "1": 53.3,
+          "2": 60.0,
+          "3": 66.7,
+          "4": 66.7,
+          "5": 66.7,
+          "6": 66.7,
+          "7": 66.7,
+          "8": 66.7,
+          "9": 66.7,
+          "10": 66.7
+        },
+        "k_curve_std_pct": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0,
+          "5": 0.0,
+          "6": 0.0,
+          "7": 0.0,
+          "8": 0.0,
+          "9": 0.0,
+          "10": 0.0
+        },
+        "area_under_k_curve": 0.6336
+      },
+      {
+        "model_family": "qwen2.5-3b",
+        "display_name": "Qwen2.5-3B",
+        "tier": "INT8",
+        "quant_tag": "q8_0",
+        "bits": 8,
+        "memory_gb": 3.6,
+        "num_episodes": 15,
+        "num_unique_tasks": 15,
+        "num_trials": 1,
+        "standard_k": 10,
+        "strict_k": 2,
+        "standard_pass_rate_pct": 66.7,
+        "strict_pass_rate_pct": 53.3,
+        "masking_gap_pct": -13.3,
+        "total_tool_errors": 13,
+        "channel_counts": {
+          "tool_name_hallucination": 1,
+          "argument_schema_error": 4,
+          "entity_id_mismatch": 8
+        },
+        "amplification_vs_fp16": {
+          "total": 1.18,
+          "entity_id_mismatch": 1.14
+        },
+        "k_curve_pct": {
+          "0": 40.0,
+          "1": 46.7,
+          "2": 53.3,
+          "3": 60.0,
+          "4": 66.7,
+          "5": 66.7,
+          "6": 66.7,
+          "7": 66.7,
+          "8": 66.7,
+          "9": 66.7,
+          "10": 66.7
+        },
+        "k_curve_std_pct": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0,
+          "5": 0.0,
+          "6": 0.0,
+          "7": 0.0,
+          "8": 0.0,
+          "9": 0.0,
+          "10": 0.0
+        },
+        "area_under_k_curve": 0.6136
+      },
+      {
+        "model_family": "qwen2.5-3b",
+        "display_name": "Qwen2.5-3B",
+        "tier": "INT4",
+        "quant_tag": "q4_K_M",
+        "bits": 4,
+        "memory_gb": 2.2,
+        "num_episodes": 15,
+        "num_unique_tasks": 15,
+        "num_trials": 1,
+        "standard_k": 10,
+        "strict_k": 2,
+        "standard_pass_rate_pct": 60.0,
+        "strict_pass_rate_pct": 26.7,
+        "masking_gap_pct": -33.3,
+        "total_tool_errors": 28,
+        "channel_counts": {
+          "tool_name_hallucination": 2,
+          "argument_schema_error": 7,
+          "entity_id_mismatch": 19
+        },
+        "amplification_vs_fp16": {
+          "total": 2.55,
+          "entity_id_mismatch": 2.71
+        },
+        "k_curve_pct": {
+          "0": 13.3,
+          "1": 20.0,
+          "2": 26.7,
+          "3": 40.0,
+          "4": 53.3,
+          "5": 60.0,
+          "6": 60.0,
+          "7": 60.0,
+          "8": 60.0,
+          "9": 60.0,
+          "10": 60.0
+        },
+        "k_curve_std_pct": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0,
+          "5": 0.0,
+          "6": 0.0,
+          "7": 0.0,
+          "8": 0.0,
+          "9": 0.0,
+          "10": 0.0
+        },
+        "area_under_k_curve": 0.4766
+      },
+      {
+        "model_family": "qwen2.5-3b",
+        "display_name": "Qwen2.5-3B",
+        "tier": "INT3",
+        "quant_tag": "q3_K_S",
+        "bits": 3,
+        "memory_gb": 1.7,
+        "num_episodes": 15,
+        "num_unique_tasks": 15,
+        "num_trials": 1,
+        "standard_k": 10,
+        "strict_k": 2,
+        "standard_pass_rate_pct": 33.3,
+        "strict_pass_rate_pct": 6.7,
+        "masking_gap_pct": -26.7,
+        "total_tool_errors": 54,
+        "channel_counts": {
+          "tool_name_hallucination": 7,
+          "argument_schema_error": 16,
+          "entity_id_mismatch": 31
+        },
+        "amplification_vs_fp16": {
+          "total": 4.91,
+          "entity_id_mismatch": 4.43
+        },
+        "k_curve_pct": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 6.7,
+          "3": 13.3,
+          "4": 20.0,
+          "5": 20.0,
+          "6": 26.7,
+          "7": 33.3,
+          "8": 33.3,
+          "9": 33.3,
+          "10": 33.3
+        },
+        "k_curve_std_pct": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0,
+          "5": 0.0,
+          "6": 0.0,
+          "7": 0.0,
+          "8": 0.0,
+          "9": 0.0,
+          "10": 0.0
+        },
+        "area_under_k_curve": 0.2032
+      },
+      {
+        "model_family": "qwen2.5-3b",
+        "display_name": "Qwen2.5-3B",
+        "tier": "INT2",
+        "quant_tag": "q2_K",
+        "bits": 2,
+        "memory_gb": 1.3,
+        "num_episodes": 15,
+        "num_unique_tasks": 15,
+        "num_trials": 1,
+        "standard_k": 10,
+        "strict_k": 2,
+        "standard_pass_rate_pct": 6.7,
+        "strict_pass_rate_pct": 0.0,
+        "masking_gap_pct": -6.7,
+        "total_tool_errors": 112,
+        "channel_counts": {
+          "tool_name_hallucination": 25,
+          "argument_schema_error": 46,
+          "entity_id_mismatch": 41
+        },
+        "amplification_vs_fp16": {
+          "total": 10.18,
+          "entity_id_mismatch": 5.86
+        },
+        "k_curve_pct": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0,
+          "5": 0.0,
+          "6": 0.0,
+          "7": 0.0,
+          "8": 6.7,
+          "9": 6.7,
+          "10": 6.7
+        },
+        "k_curve_std_pct": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0,
+          "5": 0.0,
+          "6": 0.0,
+          "7": 0.0,
+          "8": 0.0,
+          "9": 0.0,
+          "10": 0.0
+        },
+        "area_under_k_curve": 0.0168
+      }
+    ],
+    "llama3.2-3b": [
+      {
+        "model_family": "llama3.2-3b",
+        "display_name": "Llama 3.2 3B",
+        "tier": "FP16",
+        "quant_tag": "fp16",
+        "bits": 16,
+        "memory_gb": 6.8,
+        "num_episodes": 15,
+        "num_unique_tasks": 15,
+        "num_trials": 1,
+        "standard_k": 10,
+        "strict_k": 2,
+        "standard_pass_rate_pct": 60.0,
+        "strict_pass_rate_pct": 46.7,
+        "masking_gap_pct": -13.3,
+        "total_tool_errors": 16,
+        "channel_counts": {
+          "tool_name_hallucination": 2,
+          "argument_schema_error": 4,
+          "entity_id_mismatch": 10
+        },
+        "amplification_vs_fp16": {
+          "total": 1.0,
+          "entity_id_mismatch": 1.0
+        },
+        "k_curve_pct": {
+          "0": 26.7,
+          "1": 40.0,
+          "2": 46.7,
+          "3": 53.3,
+          "4": 60.0,
+          "5": 60.0,
+          "6": 60.0,
+          "7": 60.0,
+          "8": 60.0,
+          "9": 60.0,
+          "10": 60.0
+        },
+        "k_curve_std_pct": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0,
+          "5": 0.0,
+          "6": 0.0,
+          "7": 0.0,
+          "8": 0.0,
+          "9": 0.0,
+          "10": 0.0
+        },
+        "area_under_k_curve": 0.5433
+      },
+      {
+        "model_family": "llama3.2-3b",
+        "display_name": "Llama 3.2 3B",
+        "tier": "INT8",
+        "quant_tag": "q8_0",
+        "bits": 8,
+        "memory_gb": 3.6,
+        "num_episodes": 15,
+        "num_unique_tasks": 15,
+        "num_trials": 1,
+        "standard_k": 10,
+        "strict_k": 2,
+        "standard_pass_rate_pct": 60.0,
+        "strict_pass_rate_pct": 40.0,
+        "masking_gap_pct": -20.0,
+        "total_tool_errors": 19,
+        "channel_counts": {
+          "tool_name_hallucination": 2,
+          "argument_schema_error": 5,
+          "entity_id_mismatch": 12
+        },
+        "amplification_vs_fp16": {
+          "total": 1.19,
+          "entity_id_mismatch": 1.2
+        },
+        "k_curve_pct": {
+          "0": 20.0,
+          "1": 33.3,
+          "2": 40.0,
+          "3": 53.3,
+          "4": 60.0,
+          "5": 60.0,
+          "6": 60.0,
+          "7": 60.0,
+          "8": 60.0,
+          "9": 60.0,
+          "10": 60.0
+        },
+        "k_curve_std_pct": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0,
+          "5": 0.0,
+          "6": 0.0,
+          "7": 0.0,
+          "8": 0.0,
+          "9": 0.0,
+          "10": 0.0
+        },
+        "area_under_k_curve": 0.5266
+      },
+      {
+        "model_family": "llama3.2-3b",
+        "display_name": "Llama 3.2 3B",
+        "tier": "INT4",
+        "quant_tag": "q4_K_M",
+        "bits": 4,
+        "memory_gb": 2.2,
+        "num_episodes": 15,
+        "num_unique_tasks": 15,
+        "num_trials": 1,
+        "standard_k": 10,
+        "strict_k": 2,
+        "standard_pass_rate_pct": 53.3,
+        "strict_pass_rate_pct": 13.3,
+        "masking_gap_pct": -40.0,
+        "total_tool_errors": 39,
+        "channel_counts": {
+          "tool_name_hallucination": 3,
+          "argument_schema_error": 9,
+          "entity_id_mismatch": 27
+        },
+        "amplification_vs_fp16": {
+          "total": 2.44,
+          "entity_id_mismatch": 2.7
+        },
+        "k_curve_pct": {
+          "0": 6.7,
+          "1": 6.7,
+          "2": 13.3,
+          "3": 26.7,
+          "4": 33.3,
+          "5": 46.7,
+          "6": 53.3,
+          "7": 53.3,
+          "8": 53.3,
+          "9": 53.3,
+          "10": 53.3
+        },
+        "k_curve_std_pct": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0,
+          "5": 0.0,
+          "6": 0.0,
+          "7": 0.0,
+          "8": 0.0,
+          "9": 0.0,
+          "10": 0.0
+        },
+        "area_under_k_curve": 0.3699
+      },
+      {
+        "model_family": "llama3.2-3b",
+        "display_name": "Llama 3.2 3B",
+        "tier": "INT3",
+        "quant_tag": "q3_K_S",
+        "bits": 3,
+        "memory_gb": 1.7,
+        "num_episodes": 15,
+        "num_unique_tasks": 15,
+        "num_trials": 1,
+        "standard_k": 10,
+        "strict_k": 2,
+        "standard_pass_rate_pct": 20.0,
+        "strict_pass_rate_pct": 0.0,
+        "masking_gap_pct": -20.0,
+        "total_tool_errors": 71,
+        "channel_counts": {
+          "tool_name_hallucination": 11,
+          "argument_schema_error": 22,
+          "entity_id_mismatch": 38
+        },
+        "amplification_vs_fp16": {
+          "total": 4.44,
+          "entity_id_mismatch": 3.8
+        },
+        "k_curve_pct": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 6.7,
+          "5": 6.7,
+          "6": 13.3,
+          "7": 13.3,
+          "8": 20.0,
+          "9": 20.0,
+          "10": 20.0
+        },
+        "k_curve_std_pct": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0,
+          "5": 0.0,
+          "6": 0.0,
+          "7": 0.0,
+          "8": 0.0,
+          "9": 0.0,
+          "10": 0.0
+        },
+        "area_under_k_curve": 0.09
+      },
+      {
+        "model_family": "llama3.2-3b",
+        "display_name": "Llama 3.2 3B",
+        "tier": "INT2",
+        "quant_tag": "q2_K",
+        "bits": 2,
+        "memory_gb": 1.3,
+        "num_episodes": 15,
+        "num_unique_tasks": 15,
+        "num_trials": 1,
+        "standard_k": 10,
+        "strict_k": 2,
+        "standard_pass_rate_pct": 0.0,
+        "strict_pass_rate_pct": 0.0,
+        "masking_gap_pct": 0.0,
+        "total_tool_errors": 134,
+        "channel_counts": {
+          "tool_name_hallucination": 32,
+          "argument_schema_error": 56,
+          "entity_id_mismatch": 46
+        },
+        "amplification_vs_fp16": {
+          "total": 8.38,
+          "entity_id_mismatch": 4.6
+        },
+        "k_curve_pct": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0,
+          "5": 0.0,
+          "6": 0.0,
+          "7": 0.0,
+          "8": 0.0,
+          "9": 0.0,
+          "10": 0.0
+        },
+        "k_curve_std_pct": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0,
+          "5": 0.0,
+          "6": 0.0,
+          "7": 0.0,
+          "8": 0.0,
+          "9": 0.0,
+          "10": 0.0
+        },
+        "area_under_k_curve": 0.0
+      }
+    ]
+  },
+  "hardware_alignment": {
+    "mobile_6gb": [
+      {
+        "tier": "FP16",
+        "quant_tag": "fp16",
+        "memory_gb": 6.8,
+        "device_key": "mobile_6gb",
+        "device_name": "6 GB Mobile Smartphone",
+        "total_ram_gb": 6.0,
+        "usable_app_ram_gb": 3.5,
+        "fits_device": false,
+        "headroom_gb": -3.3
+      },
+      {
+        "tier": "INT8",
+        "quant_tag": "q8_0",
+        "memory_gb": 3.6,
+        "device_key": "mobile_6gb",
+        "device_name": "6 GB Mobile Smartphone",
+        "total_ram_gb": 6.0,
+        "usable_app_ram_gb": 3.5,
+        "fits_device": false,
+        "headroom_gb": -0.1
+      },
+      {
+        "tier": "INT4",
+        "quant_tag": "q4_K_M",
+        "memory_gb": 2.2,
+        "device_key": "mobile_6gb",
+        "device_name": "6 GB Mobile Smartphone",
+        "total_ram_gb": 6.0,
+        "usable_app_ram_gb": 3.5,
+        "fits_device": true,
+        "headroom_gb": 1.3
+      },
+      {
+        "tier": "INT3",
+        "quant_tag": "q3_K_S",
+        "memory_gb": 1.7,
+        "device_key": "mobile_6gb",
+        "device_name": "6 GB Mobile Smartphone",
+        "total_ram_gb": 6.0,
+        "usable_app_ram_gb": 3.5,
+        "fits_device": true,
+        "headroom_gb": 1.8
+      },
+      {
+        "tier": "INT2",
+        "quant_tag": "q2_K",
+        "memory_gb": 1.3,
+        "device_key": "mobile_6gb",
+        "device_name": "6 GB Mobile Smartphone",
+        "total_ram_gb": 6.0,
+        "usable_app_ram_gb": 3.5,
+        "fits_device": true,
+        "headroom_gb": 2.2
+      }
+    ],
+    "mobile_8gb": [
+      {
+        "tier": "FP16",
+        "quant_tag": "fp16",
+        "memory_gb": 6.8,
+        "device_key": "mobile_8gb",
+        "device_name": "8 GB Mobile Smartphone",
+        "total_ram_gb": 8.0,
+        "usable_app_ram_gb": 5.0,
+        "fits_device": false,
+        "headroom_gb": -1.8
+      },
+      {
+        "tier": "INT8",
+        "quant_tag": "q8_0",
+        "memory_gb": 3.6,
+        "device_key": "mobile_8gb",
+        "device_name": "8 GB Mobile Smartphone",
+        "total_ram_gb": 8.0,
+        "usable_app_ram_gb": 5.0,
+        "fits_device": true,
+        "headroom_gb": 1.4
+      },
+      {
+        "tier": "INT4",
+        "quant_tag": "q4_K_M",
+        "memory_gb": 2.2,
+        "device_key": "mobile_8gb",
+        "device_name": "8 GB Mobile Smartphone",
+        "total_ram_gb": 8.0,
+        "usable_app_ram_gb": 5.0,
+        "fits_device": true,
+        "headroom_gb": 2.8
+      },
+      {
+        "tier": "INT3",
+        "quant_tag": "q3_K_S",
+        "memory_gb": 1.7,
+        "device_key": "mobile_8gb",
+        "device_name": "8 GB Mobile Smartphone",
+        "total_ram_gb": 8.0,
+        "usable_app_ram_gb": 5.0,
+        "fits_device": true,
+        "headroom_gb": 3.3
+      },
+      {
+        "tier": "INT2",
+        "quant_tag": "q2_K",
+        "memory_gb": 1.3,
+        "device_key": "mobile_8gb",
+        "device_name": "8 GB Mobile Smartphone",
+        "total_ram_gb": 8.0,
+        "usable_app_ram_gb": 5.0,
+        "fits_device": true,
+        "headroom_gb": 3.7
+      }
+    ],
+    "laptop_16gb": [
+      {
+        "tier": "FP16",
+        "quant_tag": "fp16",
+        "memory_gb": 6.8,
+        "device_key": "laptop_16gb",
+        "device_name": "16 GB Consumer Laptop",
+        "total_ram_gb": 16.0,
+        "usable_app_ram_gb": 10.0,
+        "fits_device": true,
+        "headroom_gb": 3.2
+      },
+      {
+        "tier": "INT8",
+        "quant_tag": "q8_0",
+        "memory_gb": 3.6,
+        "device_key": "laptop_16gb",
+        "device_name": "16 GB Consumer Laptop",
+        "total_ram_gb": 16.0,
+        "usable_app_ram_gb": 10.0,
+        "fits_device": true,
+        "headroom_gb": 6.4
+      },
+      {
+        "tier": "INT4",
+        "quant_tag": "q4_K_M",
+        "memory_gb": 2.2,
+        "device_key": "laptop_16gb",
+        "device_name": "16 GB Consumer Laptop",
+        "total_ram_gb": 16.0,
+        "usable_app_ram_gb": 10.0,
+        "fits_device": true,
+        "headroom_gb": 7.8
+      },
+      {
+        "tier": "INT3",
+        "quant_tag": "q3_K_S",
+        "memory_gb": 1.7,
+        "device_key": "laptop_16gb",
+        "device_name": "16 GB Consumer Laptop",
+        "total_ram_gb": 16.0,
+        "usable_app_ram_gb": 10.0,
+        "fits_device": true,
+        "headroom_gb": 8.3
+      },
+      {
+        "tier": "INT2",
+        "quant_tag": "q2_K",
+        "memory_gb": 1.3,
+        "device_key": "laptop_16gb",
+        "device_name": "16 GB Consumer Laptop",
+        "total_ram_gb": 16.0,
+        "usable_app_ram_gb": 10.0,
+        "fits_device": true,
+        "headroom_gb": 8.7
+      }
+    ],
+    "workstation_48gb": [
+      {
+        "tier": "FP16",
+        "quant_tag": "fp16",
+        "memory_gb": 6.8,
+        "device_key": "workstation_48gb",
+        "device_name": "Apple M3 Max (48 GB)",
+        "total_ram_gb": 48.0,
+        "usable_app_ram_gb": 36.0,
+        "fits_device": true,
+        "headroom_gb": 29.2
+      },
+      {
+        "tier": "INT8",
+        "quant_tag": "q8_0",
+        "memory_gb": 3.6,
+        "device_key": "workstation_48gb",
+        "device_name": "Apple M3 Max (48 GB)",
+        "total_ram_gb": 48.0,
+        "usable_app_ram_gb": 36.0,
+        "fits_device": true,
+        "headroom_gb": 32.4
+      },
+      {
+        "tier": "INT4",
+        "quant_tag": "q4_K_M",
+        "memory_gb": 2.2,
+        "device_key": "workstation_48gb",
+        "device_name": "Apple M3 Max (48 GB)",
+        "total_ram_gb": 48.0,
+        "usable_app_ram_gb": 36.0,
+        "fits_device": true,
+        "headroom_gb": 33.8
+      },
+      {
+        "tier": "INT3",
+        "quant_tag": "q3_K_S",
+        "memory_gb": 1.7,
+        "device_key": "workstation_48gb",
+        "device_name": "Apple M3 Max (48 GB)",
+        "total_ram_gb": 48.0,
+        "usable_app_ram_gb": 36.0,
+        "fits_device": true,
+        "headroom_gb": 34.3
+      },
+      {
+        "tier": "INT2",
+        "quant_tag": "q2_K",
+        "memory_gb": 1.3,
+        "device_key": "workstation_48gb",
+        "device_name": "Apple M3 Max (48 GB)",
+        "total_ram_gb": 48.0,
+        "usable_app_ram_gb": 36.0,
+        "fits_device": true,
+        "headroom_gb": 34.7
+      }
+    ]
+  }
+}

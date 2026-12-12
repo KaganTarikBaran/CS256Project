@@ -25,6 +25,22 @@ This repository implements the complete evaluation and analysis harness for **Er
 ├── pyproject.toml
 ├── requirements.txt
 ├── README.md
+├── data/
+│   ├── summary_table.csv
+│   ├── k_curves.csv
+│   ├── channel_breakdown.csv
+│   ├── hardware_alignment.csv
+│   └── summary_results.json
+├── doc/
+│   ├── Error_Budget_Masking_Final_Report.pdf
+│   ├── figures/
+│   │   ├── fig1_architecture.png (.pdf)
+│   │   ├── fig2_precision_sweep.png (.pdf)
+│   │   ├── fig3_continuous_k_curves.png (.pdf)
+│   │   ├── fig4_failure_channels.png (.pdf)
+│   │   └── fig5_hardware_frontier.png (.pdf)
+│   └── paper/
+│       └── main.tex
 ├── src/
 │   └── ebm_eval/
 │       ├── __init__.py
