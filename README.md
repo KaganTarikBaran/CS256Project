@@ -22,6 +22,7 @@ This repository implements the complete evaluation and analysis harness for **Er
 
 ```text
 .
+├── Final_Report.pdf
 ├── pyproject.toml
 ├── requirements.txt
 ├── README.md
@@ -32,7 +33,6 @@ This repository implements the complete evaluation and analysis harness for **Er
 │   ├── hardware_alignment.csv
 │   └── summary_results.json
 ├── doc/
-│   ├── Error_Budget_Masking_Final_Report.pdf
 │   └── figures/
 │       ├── fig1_architecture.png (.pdf)
 │       ├── fig2_precision_sweep.png (.pdf)
