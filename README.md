@@ -33,34 +33,26 @@ This repository implements the complete evaluation and analysis harness for **Er
 │   └── summary_results.json
 ├── doc/
 │   ├── Error_Budget_Masking_Final_Report.pdf
-│   ├── figures/
-│   │   ├── fig1_architecture.png (.pdf)
-│   │   ├── fig2_precision_sweep.png (.pdf)
-│   │   ├── fig3_continuous_k_curves.png (.pdf)
-│   │   ├── fig4_failure_channels.png (.pdf)
-│   │   └── fig5_hardware_frontier.png (.pdf)
-│   └── paper/
-│       └── main.tex
-├── src/
-│   └── ebm_eval/
-│       ├── __init__.py
-│       ├── __main__.py
-│       ├── cli.py
-│       ├── config.py
-│       ├── error_parser.py
-│       ├── hardware.py
-│       ├── log_loader.py
-│       ├── ollama_client.py
-│       ├── plotting.py
-│       ├── reporting.py
-│       ├── runner.py
-│       └── scorer.py
-└── tests/
-    ├── test_error_parser.py
-    ├── test_hardware.py
-    ├── test_log_loader.py
-    ├── test_runner_and_cli.py
-    └── test_scorer.py
+│   └── figures/
+│       ├── fig1_architecture.png (.pdf)
+│       ├── fig2_precision_sweep.png (.pdf)
+│       ├── fig3_continuous_k_curves.png (.pdf)
+│       ├── fig4_failure_channels.png (.pdf)
+│       └── fig5_hardware_frontier.png (.pdf)
+└── src/
+    └── ebm_eval/
+        ├── __init__.py
+        ├── __main__.py
+        ├── cli.py
+        ├── config.py
+        ├── error_parser.py
+        ├── hardware.py
+        ├── log_loader.py
+        ├── ollama_client.py
+        ├── plotting.py
+        ├── reporting.py
+        ├── runner.py
+        └── scorer.py
 ```
 
 ## Prerequisites
@@ -218,14 +210,6 @@ ebm-eval plot \
   --output-dir outputs/proposed_5tier/figures
 ```
 
-## Running Unit Tests
-
-Run the full unit test suite (no live Ollama server required):
-
-```bash
-PYTHONPATH=src python3 -m unittest discover -s tests -v
-```
-
 ## Summary of Reference Experimental Findings
 
 Local evaluation on a 15-task $\tau^2$-bench retail slice via Ollama on an Apple M3 Max (48 GB) with Llama 3.1 8B as user simulator:
@@ -248,6 +232,6 @@ Key takeaways:
 ## References
 
 1. J. Jang, K. Yang, H. Lim, and H. Park, *"Flat score, amplified failures: How the error budget masks damage in quantized LLM agents,"* arXiv preprint arXiv:2607.27275, Jul. 2026.
-2. S. Yao, N. Shinn, P. Razavi, and K. Narasimhan, *"$\tau$-bench: A benchmark for Tool-Agent-User interaction in real-world domains,"* arXiv preprint arXiv:2406.12045, Jun. 2024.
+2. V. Barres, H. Dong, S. Ray, X. Si, and K. Narasimhan, *"$\tau^2$-Bench: Evaluating Conversational Agents in a Dual-Control Environment,"* arXiv preprint arXiv:2506.07982, Jun. 2025.
 3. AI@Meta, *"Llama 3.2: Revolutionizing edge AI and vision with open, customizable models,"* Meta AI Technical Blog, Sep. 2024.
 4. A. Yang et al., *"Qwen2.5 Technical Report,"* arXiv preprint arXiv:2412.15115, Dec. 2024.
