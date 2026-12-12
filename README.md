@@ -232,6 +232,6 @@ Key takeaways:
 ## References
 
 1. J. Jang, K. Yang, H. Lim, and H. Park, *"Flat score, amplified failures: How the error budget masks damage in quantized LLM agents,"* arXiv preprint arXiv:2607.27275, Jul. 2026.
-2. V. Barres, H. Dong, S. Ray, X. Si, and K. Narasimhan, *"$\tau^2$-Bench: Evaluating Conversational Agents in a Dual-Control Environment,"* arXiv preprint arXiv:2506.07982, Jun. 2025.
+2. V. Barres, H. Dong, S. Ray, X. Si, and K. Narasimhan, *"tau^2-Bench: Evaluating Conversational Agents in a Dual-Control Environment,"* arXiv preprint arXiv:2506.07982, Jun. 2025.
 3. AI@Meta, *"Llama 3.2: Revolutionizing edge AI and vision with open, customizable models,"* Meta AI Technical Blog, Sep. 2024.
 4. A. Yang et al., *"Qwen2.5 Technical Report,"* arXiv preprint arXiv:2412.15115, Dec. 2024.
