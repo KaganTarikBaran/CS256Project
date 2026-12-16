@@ -16,7 +16,7 @@ This repository implements the complete evaluation and analysis harness for **Er
    - `entity_id_mismatch` — invalid or mismatched `order_id`, `item_id`, `product_id`, `user_id`, or `payment_method_id` lookups and state mismatches
 4. **Deterministic Offline $K$-Budget Rescoring & Continuous $K$-Curves**: Re-evaluates saved episode logs instantaneously under any error budget $K \in [0, 10]$ (including standard $K = 10$ vs. strict $K = 2$ masking gap and Area Under the $K$-Curve) without running additional LLM inference.
 5. **Core-Tier Multi-Trial Reliability Bounds**: Supports repeated multi-trial runs on core precision tiers (`FP16`, `INT8`, `INT4`) and reports mean, standard deviation, 95% confidence interval half-widths, and task-level consistency (`pass^k`).
-6. **Hardware Alignment Mapping**: Maps each precision tier's memory footprint against consumer hardware limits, highlighting the **6 GB mobile smartphone RAM ceiling** (~3.5 GB usable app RAM), which excludes `INT8` (~3.6 GB) and forces mobile deployments onto `INT4` (~2.2 GB).
+6. **Hardware Alignment Mapping**: Maps each precision tier's memory footprint against consumer hardware limits, highlighting the **6 GB mobile smartphone RAM ceiling** (~3.5 GB usable app RAM), where the `INT8` weights (3.3-3.4 GB) leave almost no room for the KV cache, so `INT4` (1.9-2.0 GB) is the practical choice.
 
 ## Repository Structure
 
@@ -39,6 +39,7 @@ This repository implements the complete evaluation and analysis harness for **Er
 │       ├── fig3_continuous_k_curves.png (.pdf)
 │       ├── fig4_failure_channels.png (.pdf)
 │       └── fig5_hardware_frontier.png (.pdf)
+├── tests/                    # pytest unit tests
 └── src/
     └── ebm_eval/
         ├── __init__.py
@@ -226,7 +227,7 @@ Local evaluation on a 15-task $\tau^2$-bench retail slice via Ollama on an Apple
 Key takeaways:
 - **INT4 Masking Cliff**: On Qwen2.5-3B, moving from FP16 to INT4 drops $K = 10$ by only 6.7 percentage points (66.7% → 60.0%), while strict $K = 2$ drops 33.3 percentage points (60.0% → 26.7%) as step-level tool errors rise 2.55× (11 → 28).
 - **Entity ID Mismatch Dominance**: Copying exact order and item IDs across turns grows 2.7× at INT4, acting as the primary retail error surge channel while tool names remain largely intact.
-- **6 GB Mobile RAM Ceiling**: With ~3.5 GB usable app RAM on a 6 GB smartphone, `INT8` (~3.6 GB) exceeds the envelope, forcing mobile deployments to `INT4` (~2.2 GB) directly on the masking cliff.
+- **6 GB Mobile RAM Ceiling**: With ~3.5 GB usable app RAM on a 6 GB smartphone, the `INT8` weights (3.3-3.4 GB) leave almost no room for the KV cache, so mobile deployments are pushed to `INT4` (1.9-2.0 GB), directly on the masking cliff. Sizes are Ollama library file sizes, not measurements on a phone.
 - **Sub-4-Bit Collapse**: Pushing to `INT2` amplifies total errors 10.2× on Qwen2.5-3B (11 → 112), exhausting even the $K = 10$ retry buffer.
 
 ## References

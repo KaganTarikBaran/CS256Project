@@ -9,7 +9,6 @@ dist/
 runs/
 outputs/
 /figures/
-tests/
 doc/paper/
 .env
 .DS_Store
