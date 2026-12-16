@@ -4,6 +4,7 @@ from typing import Dict, Tuple
 
 @dataclass(frozen=True)
 class PrecisionTier:
+    # estimated_memory_gb: weight file size from the Ollama library (larger of Qwen2.5-3B / Llama 3.2 3B)
     name: str
     quant_tag: str
     bits: int
@@ -27,11 +28,11 @@ class HardwareProfile:
 
 
 PRECISION_TIERS: Tuple[PrecisionTier, ...] = (
-    PrecisionTier(name="FP16", quant_tag="fp16", bits=16, estimated_memory_gb=6.8),
-    PrecisionTier(name="INT8", quant_tag="q8_0", bits=8, estimated_memory_gb=3.6),
-    PrecisionTier(name="INT4", quant_tag="q4_K_M", bits=4, estimated_memory_gb=2.2),
-    PrecisionTier(name="INT3", quant_tag="q3_K_S", bits=3, estimated_memory_gb=1.7),
-    PrecisionTier(name="INT2", quant_tag="q2_K", bits=2, estimated_memory_gb=1.3),
+    PrecisionTier(name="FP16", quant_tag="fp16", bits=16, estimated_memory_gb=6.4),
+    PrecisionTier(name="INT8", quant_tag="q8_0", bits=8, estimated_memory_gb=3.4),
+    PrecisionTier(name="INT4", quant_tag="q4_K_M", bits=4, estimated_memory_gb=2.0),
+    PrecisionTier(name="INT3", quant_tag="q3_K_S", bits=3, estimated_memory_gb=1.5),
+    PrecisionTier(name="INT2", quant_tag="q2_K", bits=2, estimated_memory_gb=1.4),
 )
 
 PRECISION_TIER_MAP: Dict[str, PrecisionTier] = {

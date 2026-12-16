@@ -7,7 +7,7 @@
         "tier": "FP16",
         "quant_tag": "fp16",
         "bits": 16,
-        "memory_gb": 6.8,
+        "memory_gb": 6.2,
         "num_episodes": 15,
         "num_unique_tasks": 15,
         "num_trials": 1,
@@ -60,7 +60,7 @@
         "tier": "INT8",
         "quant_tag": "q8_0",
         "bits": 8,
-        "memory_gb": 3.6,
+        "memory_gb": 3.3,
         "num_episodes": 15,
         "num_unique_tasks": 15,
         "num_trials": 1,
@@ -113,7 +113,7 @@
         "tier": "INT4",
         "quant_tag": "q4_K_M",
         "bits": 4,
-        "memory_gb": 2.2,
+        "memory_gb": 1.9,
         "num_episodes": 15,
         "num_unique_tasks": 15,
         "num_trials": 1,
@@ -166,7 +166,7 @@
         "tier": "INT3",
         "quant_tag": "q3_K_S",
         "bits": 3,
-        "memory_gb": 1.7,
+        "memory_gb": 1.5,
         "num_episodes": 15,
         "num_unique_tasks": 15,
         "num_trials": 1,
@@ -274,7 +274,7 @@
         "tier": "FP16",
         "quant_tag": "fp16",
         "bits": 16,
-        "memory_gb": 6.8,
+        "memory_gb": 6.4,
         "num_episodes": 15,
         "num_unique_tasks": 15,
         "num_trials": 1,
@@ -327,7 +327,7 @@
         "tier": "INT8",
         "quant_tag": "q8_0",
         "bits": 8,
-        "memory_gb": 3.6,
+        "memory_gb": 3.4,
         "num_episodes": 15,
         "num_unique_tasks": 15,
         "num_trials": 1,
@@ -380,7 +380,7 @@
         "tier": "INT4",
         "quant_tag": "q4_K_M",
         "bits": 4,
-        "memory_gb": 2.2,
+        "memory_gb": 2.0,
         "num_episodes": 15,
         "num_unique_tasks": 15,
         "num_trials": 1,
@@ -433,7 +433,7 @@
         "tier": "INT3",
         "quant_tag": "q3_K_S",
         "bits": 3,
-        "memory_gb": 1.7,
+        "memory_gb": 1.5,
         "num_episodes": 15,
         "num_unique_tasks": 15,
         "num_trials": 1,
@@ -486,7 +486,7 @@
         "tier": "INT2",
         "quant_tag": "q2_K",
         "bits": 2,
-        "memory_gb": 1.3,
+        "memory_gb": 1.4,
         "num_episodes": 15,
         "num_unique_tasks": 15,
         "num_trials": 1,
@@ -540,228 +540,228 @@
       {
         "tier": "FP16",
         "quant_tag": "fp16",
-        "memory_gb": 6.8,
+        "memory_gb": 6.4,
         "device_key": "mobile_6gb",
         "device_name": "6 GB Mobile Smartphone",
         "total_ram_gb": 6.0,
         "usable_app_ram_gb": 3.5,
         "fits_device": false,
-        "headroom_gb": -3.3
+        "headroom_gb": -2.9
       },
       {
         "tier": "INT8",
         "quant_tag": "q8_0",
-        "memory_gb": 3.6,
+        "memory_gb": 3.4,
         "device_key": "mobile_6gb",
         "device_name": "6 GB Mobile Smartphone",
         "total_ram_gb": 6.0,
         "usable_app_ram_gb": 3.5,
-        "fits_device": false,
-        "headroom_gb": -0.1
+        "fits_device": true,
+        "headroom_gb": 0.1
       },
       {
         "tier": "INT4",
         "quant_tag": "q4_K_M",
-        "memory_gb": 2.2,
+        "memory_gb": 2.0,
         "device_key": "mobile_6gb",
         "device_name": "6 GB Mobile Smartphone",
         "total_ram_gb": 6.0,
         "usable_app_ram_gb": 3.5,
         "fits_device": true,
-        "headroom_gb": 1.3
+        "headroom_gb": 1.5
       },
       {
         "tier": "INT3",
         "quant_tag": "q3_K_S",
-        "memory_gb": 1.7,
+        "memory_gb": 1.5,
         "device_key": "mobile_6gb",
         "device_name": "6 GB Mobile Smartphone",
         "total_ram_gb": 6.0,
         "usable_app_ram_gb": 3.5,
         "fits_device": true,
-        "headroom_gb": 1.8
+        "headroom_gb": 2.0
       },
       {
         "tier": "INT2",
         "quant_tag": "q2_K",
-        "memory_gb": 1.3,
+        "memory_gb": 1.4,
         "device_key": "mobile_6gb",
         "device_name": "6 GB Mobile Smartphone",
         "total_ram_gb": 6.0,
         "usable_app_ram_gb": 3.5,
         "fits_device": true,
-        "headroom_gb": 2.2
+        "headroom_gb": 2.1
       }
     ],
     "mobile_8gb": [
       {
         "tier": "FP16",
         "quant_tag": "fp16",
-        "memory_gb": 6.8,
+        "memory_gb": 6.4,
         "device_key": "mobile_8gb",
         "device_name": "8 GB Mobile Smartphone",
         "total_ram_gb": 8.0,
         "usable_app_ram_gb": 5.0,
         "fits_device": false,
-        "headroom_gb": -1.8
+        "headroom_gb": -1.4
       },
       {
         "tier": "INT8",
         "quant_tag": "q8_0",
-        "memory_gb": 3.6,
+        "memory_gb": 3.4,
         "device_key": "mobile_8gb",
         "device_name": "8 GB Mobile Smartphone",
         "total_ram_gb": 8.0,
         "usable_app_ram_gb": 5.0,
         "fits_device": true,
-        "headroom_gb": 1.4
+        "headroom_gb": 1.6
       },
       {
         "tier": "INT4",
         "quant_tag": "q4_K_M",
-        "memory_gb": 2.2,
+        "memory_gb": 2.0,
         "device_key": "mobile_8gb",
         "device_name": "8 GB Mobile Smartphone",
         "total_ram_gb": 8.0,
         "usable_app_ram_gb": 5.0,
         "fits_device": true,
-        "headroom_gb": 2.8
+        "headroom_gb": 3.0
       },
       {
         "tier": "INT3",
         "quant_tag": "q3_K_S",
-        "memory_gb": 1.7,
+        "memory_gb": 1.5,
         "device_key": "mobile_8gb",
         "device_name": "8 GB Mobile Smartphone",
         "total_ram_gb": 8.0,
         "usable_app_ram_gb": 5.0,
         "fits_device": true,
-        "headroom_gb": 3.3
+        "headroom_gb": 3.5
       },
       {
         "tier": "INT2",
         "quant_tag": "q2_K",
-        "memory_gb": 1.3,
+        "memory_gb": 1.4,
         "device_key": "mobile_8gb",
         "device_name": "8 GB Mobile Smartphone",
         "total_ram_gb": 8.0,
         "usable_app_ram_gb": 5.0,
         "fits_device": true,
-        "headroom_gb": 3.7
+        "headroom_gb": 3.6
       }
     ],
     "laptop_16gb": [
       {
         "tier": "FP16",
         "quant_tag": "fp16",
-        "memory_gb": 6.8,
+        "memory_gb": 6.4,
         "device_key": "laptop_16gb",
         "device_name": "16 GB Consumer Laptop",
         "total_ram_gb": 16.0,
         "usable_app_ram_gb": 10.0,
         "fits_device": true,
-        "headroom_gb": 3.2
+        "headroom_gb": 3.6
       },
       {
         "tier": "INT8",
         "quant_tag": "q8_0",
-        "memory_gb": 3.6,
+        "memory_gb": 3.4,
         "device_key": "laptop_16gb",
         "device_name": "16 GB Consumer Laptop",
         "total_ram_gb": 16.0,
         "usable_app_ram_gb": 10.0,
         "fits_device": true,
-        "headroom_gb": 6.4
+        "headroom_gb": 6.6
       },
       {
         "tier": "INT4",
         "quant_tag": "q4_K_M",
-        "memory_gb": 2.2,
+        "memory_gb": 2.0,
         "device_key": "laptop_16gb",
         "device_name": "16 GB Consumer Laptop",
         "total_ram_gb": 16.0,
         "usable_app_ram_gb": 10.0,
         "fits_device": true,
-        "headroom_gb": 7.8
+        "headroom_gb": 8.0
       },
       {
         "tier": "INT3",
         "quant_tag": "q3_K_S",
-        "memory_gb": 1.7,
+        "memory_gb": 1.5,
         "device_key": "laptop_16gb",
         "device_name": "16 GB Consumer Laptop",
         "total_ram_gb": 16.0,
         "usable_app_ram_gb": 10.0,
         "fits_device": true,
-        "headroom_gb": 8.3
+        "headroom_gb": 8.5
       },
       {
         "tier": "INT2",
         "quant_tag": "q2_K",
-        "memory_gb": 1.3,
+        "memory_gb": 1.4,
         "device_key": "laptop_16gb",
         "device_name": "16 GB Consumer Laptop",
         "total_ram_gb": 16.0,
         "usable_app_ram_gb": 10.0,
         "fits_device": true,
-        "headroom_gb": 8.7
+        "headroom_gb": 8.6
       }
     ],
     "workstation_48gb": [
       {
         "tier": "FP16",
         "quant_tag": "fp16",
-        "memory_gb": 6.8,
+        "memory_gb": 6.4,
         "device_key": "workstation_48gb",
         "device_name": "Apple M3 Max (48 GB)",
         "total_ram_gb": 48.0,
         "usable_app_ram_gb": 36.0,
         "fits_device": true,
-        "headroom_gb": 29.2
+        "headroom_gb": 29.6
       },
       {
         "tier": "INT8",
         "quant_tag": "q8_0",
-        "memory_gb": 3.6,
+        "memory_gb": 3.4,
         "device_key": "workstation_48gb",
         "device_name": "Apple M3 Max (48 GB)",
         "total_ram_gb": 48.0,
         "usable_app_ram_gb": 36.0,
         "fits_device": true,
-        "headroom_gb": 32.4
+        "headroom_gb": 32.6
       },
       {
         "tier": "INT4",
         "quant_tag": "q4_K_M",
-        "memory_gb": 2.2,
+        "memory_gb": 2.0,
         "device_key": "workstation_48gb",
         "device_name": "Apple M3 Max (48 GB)",
         "total_ram_gb": 48.0,
         "usable_app_ram_gb": 36.0,
         "fits_device": true,
-        "headroom_gb": 33.8
+        "headroom_gb": 34.0
       },
       {
         "tier": "INT3",
         "quant_tag": "q3_K_S",
-        "memory_gb": 1.7,
+        "memory_gb": 1.5,
         "device_key": "workstation_48gb",
         "device_name": "Apple M3 Max (48 GB)",
         "total_ram_gb": 48.0,
         "usable_app_ram_gb": 36.0,
         "fits_device": true,
-        "headroom_gb": 34.3
+        "headroom_gb": 34.5
       },
       {
         "tier": "INT2",
         "quant_tag": "q2_K",
-        "memory_gb": 1.3,
+        "memory_gb": 1.4,
         "device_key": "workstation_48gb",
         "device_name": "Apple M3 Max (48 GB)",
         "total_ram_gb": 48.0,
         "usable_app_ram_gb": 36.0,
         "fits_device": true,
-        "headroom_gb": 34.7
+        "headroom_gb": 34.6
       }
     ]
   }
